@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01 09:32 UTC",
+  "asOf": "2026-12-02 11:58 UTC",
   "vix": null,
   "pcr": null,
   "indicators": {
@@ -9,15 +9,11 @@
       "desc": "Federal Reserve target interest rate",
       "goodLow": true,
       "value": 3.88,
-      "date": "2026-10-01",
-      "prev": 3.75,
-      "change": 0.13,
-      "changeYoY": -0.21,
+      "date": "2026-11-01",
+      "prev": 3.88,
+      "change": 0.0,
+      "changeYoY": 0.0,
       "history": [
-        {
-          "date": "2024-11",
-          "value": 4.64
-        },
         {
           "date": "2024-12",
           "value": 4.48
@@ -108,6 +104,10 @@
         },
         {
           "date": "2026-10",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11",
           "value": 3.88
         }
       ]
