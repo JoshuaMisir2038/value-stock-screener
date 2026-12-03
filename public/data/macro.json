@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02 16:22 UTC",
+  "asOf": "2026-12-03 16:03 UTC",
   "vix": null,
   "pcr": null,
   "indicators": {
@@ -553,20 +553,12 @@
       "unit": "%",
       "desc": "Yield curve spread \u2014 negative = inverted (recession signal)",
       "goodLow": false,
-      "value": 0.19,
-      "date": "2026-11-30",
-      "prev": 0.25,
-      "change": -0.06,
+      "value": 0.21,
+      "date": "2026-12-02",
+      "prev": 0.22,
+      "change": -0.01,
       "changeYoY": -0.06,
       "history": [
-        {
-          "date": "2026-10",
-          "value": 0.32
-        },
-        {
-          "date": "2026-10",
-          "value": 0.29
-        },
         {
           "date": "2026-10",
           "value": 0.38
@@ -654,6 +646,14 @@
         {
           "date": "2026-11",
           "value": 0.19
+        },
+        {
+          "date": "2026-12",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12",
+          "value": 0.21
         }
       ]
     },
