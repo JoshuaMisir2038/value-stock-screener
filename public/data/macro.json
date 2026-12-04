@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-03 20:41 UTC",
+  "asOf": "2026-12-04 22:08 UTC",
   "vix": {
-    "current": 18.77,
-    "prev": 18.38,
-    "change1d": 0.39,
-    "change1w": -8.03,
+    "current": 21.67,
+    "prev": 18.46,
+    "change1d": 3.21,
+    "change1w": -2.14,
     "high52": 35.89,
     "low52": 13.47,
     "history": [
@@ -214,14 +214,14 @@
       },
       {
         "date": "2026-12-06",
-        "value": 18.77
+        "value": 21.67
       }
     ]
   },
   "pcr": {
     "equity": {
-      "value": 0.93,
-      "date": "2026-12-03",
+      "value": 1.04,
+      "date": "2026-12-04",
       "source": "SPY + QQQ + IWM options volume",
       "history": []
     }
@@ -559,16 +559,12 @@
       "unit": "%",
       "desc": "Civilian unemployment rate (U-3)",
       "goodLow": true,
-      "value": 4.1,
-      "date": "2026-10-01",
-      "prev": 4.2,
+      "value": 4.0,
+      "date": "2026-11-01",
+      "prev": 4.1,
       "change": -0.1,
-      "changeYoY": -0.3,
+      "changeYoY": -0.5,
       "history": [
-        {
-          "date": "2024-10",
-          "value": 4.1
-        },
         {
           "date": "2024-11",
           "value": 4.2
@@ -660,6 +656,10 @@
         {
           "date": "2026-10",
           "value": 4.1
+        },
+        {
+          "date": "2026-11",
+          "value": 4.0
         }
       ]
     },
@@ -777,16 +777,12 @@
       "unit": "%",
       "desc": "Yield curve spread \u2014 negative = inverted (recession signal)",
       "goodLow": false,
-      "value": 0.21,
-      "date": "2026-12-02",
-      "prev": 0.22,
-      "change": -0.01,
-      "changeYoY": -0.06,
+      "value": 0.22,
+      "date": "2026-12-03",
+      "prev": 0.21,
+      "change": 0.01,
+      "changeYoY": -0.07,
       "history": [
-        {
-          "date": "2026-10",
-          "value": 0.38
-        },
         {
           "date": "2026-10",
           "value": 0.37
@@ -878,6 +874,10 @@
         {
           "date": "2026-12",
           "value": 0.21
+        },
+        {
+          "date": "2026-12",
+          "value": 0.22
         }
       ]
     },
