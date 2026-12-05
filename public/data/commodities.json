@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-04 22:08 UTC",
+  "asOf": "2026-12-05 02:42 UTC",
   "energy": [
     {
       "ticker": "CL=F",
       "name": "WTI Crude Oil",
       "unit": "$/bbl",
-      "price": 83.06,
-      "change1d": -1.54,
-      "change1w": -0.02,
+      "price": 83.07,
+      "change1d": -1.53,
+      "change1w": -0.01,
       "high52": 119.48,
       "low52": 54.98
     },
@@ -15,9 +15,9 @@
       "ticker": "BZ=F",
       "name": "Brent Crude",
       "unit": "$/bbl",
-      "price": 91.47,
-      "change1d": -1.58,
-      "change1w": -4.16,
+      "price": 91.44,
+      "change1d": -1.61,
+      "change1w": -4.19,
       "high52": 126.1,
       "low52": 58.72
     },
@@ -35,9 +35,9 @@
       "ticker": "RB=F",
       "name": "RBOB Gasoline",
       "unit": "$/gal",
-      "price": 2.4591,
-      "change1d": -2.14,
-      "change1w": 0.62,
+      "price": 2.4588,
+      "change1d": -2.15,
+      "change1w": 0.61,
       "high52": 3.8232,
       "low52": 1.6656
     }
@@ -47,9 +47,9 @@
       "ticker": "GC=F",
       "name": "Gold",
       "unit": "$/oz",
-      "price": 3819.8,
+      "price": 3820.1001,
       "change1d": 1.3,
-      "change1w": 4.95,
+      "change1w": 4.96,
       "high52": 5586.2002,
       "low52": 3425.2
     },
@@ -57,9 +57,9 @@
       "ticker": "SI=F",
       "name": "Silver",
       "unit": "$/oz",
-      "price": 46.49,
-      "change1d": 1.23,
-      "change1w": 7.7,
+      "price": 46.5,
+      "change1d": 1.25,
+      "change1w": 7.72,
       "high52": 121.3,
       "low52": 40.052
     },
@@ -77,9 +77,9 @@
       "ticker": "PL=F",
       "name": "Platinum",
       "unit": "$/oz",
-      "price": 1361.8,
-      "change1d": 0.52,
-      "change1w": 3.65,
+      "price": 1362.5,
+      "change1d": 0.57,
+      "change1w": 3.7,
       "high52": 2852.3999,
       "low52": 1241.4
     },
@@ -87,9 +87,9 @@
       "ticker": "PA=F",
       "name": "Palladium",
       "unit": "$/oz",
-      "price": 967.5,
-      "change1d": 2.64,
-      "change1w": 10.09,
+      "price": 966.5,
+      "change1d": 2.54,
+      "change1w": 9.98,
       "high52": 2169.8999,
       "low52": 831.1
     }
