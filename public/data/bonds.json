@@ -1,45 +1,45 @@
 {
-  "asOf": "2026-12-17 23:49 UTC",
+  "asOf": "2026-12-18 18:20 UTC",
   "us": [
     {
       "ticker": "^IRX",
       "name": "3-Month T-Bill",
       "maturity": "3M",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 4.287,
+      "change1d": 0.16,
+      "change1w": 0.99,
+      "high52": 4.29,
+      "low52": 3.507
     },
     {
       "ticker": "^FVX",
       "name": "5-Year T-Note",
       "maturity": "5Y",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 4.816,
+      "change1d": 0.23,
+      "change1w": 1.73,
+      "high52": 5.153,
+      "low52": 3.507
     },
     {
       "ticker": "^TNX",
       "name": "10-Year T-Note",
       "maturity": "10Y",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 4.979,
+      "change1d": 0.16,
+      "change1w": 1.97,
+      "high52": 5.364,
+      "low52": 3.956
     },
     {
       "ticker": "^TYX",
       "name": "30-Year T-Bond",
       "maturity": "30Y",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 5.374,
+      "change1d": 0.19,
+      "change1w": 2.03,
+      "high52": 5.732,
+      "low52": 4.627
     }
   ],
   "international": [
@@ -47,51 +47,51 @@
       "ticker": "IGOV",
       "name": "Developed Markets Govt Bonds",
       "region": "Global DM",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 37.95,
+      "change1d": -3.46,
+      "change1w": -4.31,
+      "high52": 43.12,
+      "low52": 37.83
     },
     {
       "ticker": "BWX",
       "name": "Intl Treasury Bond",
       "region": "Global DM",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 20.845,
+      "change1d": -0.17,
+      "change1w": -0.88,
+      "high52": 22.6481,
+      "low52": 20.7515
     },
     {
       "ticker": "BNDX",
       "name": "Total Intl Bond (Hedged)",
       "region": "Global",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 47.085,
+      "change1d": 0.16,
+      "change1w": -1.89,
+      "high52": 48.14,
+      "low52": 46.3969
     },
     {
       "ticker": "EMB",
       "name": "EM USD Sovereign Debt",
       "region": "Emerging Markets",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 89.68,
+      "change1d": -0.34,
+      "change1w": -0.46,
+      "high52": 94.2817,
+      "low52": 88.8628
     },
     {
       "ticker": "EMLC",
       "name": "EM Local Currency Bonds",
       "region": "Emerging Markets",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 23.895,
+      "change1d": -0.15,
+      "change1w": 0.15,
+      "high52": 25.3531,
+      "low52": 23.6064
     }
   ],
   "corporate": [
@@ -99,41 +99,41 @@
       "ticker": "LQD",
       "name": "US Investment Grade Corp",
       "type": "IG Corp",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 103.215,
+      "change1d": -0.23,
+      "change1w": -0.55,
+      "high52": 107.581,
+      "low52": 100.3861
     },
     {
       "ticker": "HYG",
       "name": "US High Yield Corp",
       "type": "HY Corp",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 76.02,
+      "change1d": -0.31,
+      "change1w": -0.13,
+      "high52": 78.3657,
+      "low52": 75.1199
     },
     {
       "ticker": "JNK",
       "name": "US High Yield (alt)",
       "type": "HY Corp",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 91.555,
+      "change1d": 0.29,
+      "change1w": 0.49,
+      "high52": 94.0431,
+      "low52": 89.8259
     },
     {
       "ticker": "VCIT",
       "name": "Vanguard Corp Bond Interm",
       "type": "IG Corp",
-      "price": null,
-      "change1d": null,
-      "change1w": null,
-      "high52": null,
-      "low52": null
+      "price": 78.81,
+      "change1d": 0.19,
+      "change1w": -0.54,
+      "high52": 81.4014,
+      "low52": 76.9328
     }
   ]
 }
