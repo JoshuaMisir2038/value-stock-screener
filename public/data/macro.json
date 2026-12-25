@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24 20:05 UTC",
+  "asOf": "2026-12-25 00:39 UTC",
   "vix": {
     "current": 14.82,
     "prev": 15.68,
@@ -220,8 +220,8 @@
   },
   "pcr": {
     "equity": {
-      "value": 0.55,
-      "date": "2026-12-24",
+      "value": 0.62,
+      "date": "2026-12-25",
       "source": "SPY + QQQ + IWM options volume",
       "history": []
     }
@@ -777,16 +777,12 @@
       "unit": "%",
       "desc": "Yield curve spread \u2014 negative = inverted (recession signal)",
       "goodLow": false,
-      "value": 0.17,
-      "date": "2026-12-23",
+      "value": 0.19,
+      "date": "2026-12-24",
       "prev": 0.17,
-      "change": 0.0,
-      "changeYoY": -0.05,
+      "change": 0.02,
+      "changeYoY": 0.01,
       "history": [
-        {
-          "date": "2026-11",
-          "value": 0.28
-        },
         {
           "date": "2026-11",
           "value": 0.29
@@ -878,6 +874,10 @@
         {
           "date": "2026-12",
           "value": 0.17
+        },
+        {
+          "date": "2026-12",
+          "value": 0.19
         }
       ]
     },
